@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arisa's Portfolio ✨</title>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #f0faff; 
+            --primary-blue: #a2d2ff;
+            --secondary-blue: #caf0f8;
+            --text-color: #4a6fa5;
+            --card-bg: #ffffff;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Kanit', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        nav {
+            background-color: rgba(255, 255, 255, 0.8);
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: center;
+            backdrop-filter: blur(5px);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo { font-weight: 600; color: var(--primary-blue); }
+
+        header {
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(180deg, #bde0fe 0%, #f0faff 100%);
+            padding: 20px;
+        }
+
+        /* --- ส่วนที่ใส่รูปในวงกลมสีขาว --- */
+        .profile-img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            background-color: #fff;
+            margin-bottom: 20px;
+            border: 8px solid white;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            /* ใช้รูปภาพจากลิงก์ที่คุณส่งมา */
+            background-image: url('https://i.ibb.co/LXSyZWDS/image.png'); 
+            background-size: cover;
+            background-position: center;
+        }
+
+        h1 { font-size: 2.2rem; color: #5c9ead; margin-bottom: 5px; }
+
+        .student-id {
+            background: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 1rem;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+
+        .container {
+            max-width: 800px;
+            margin: -30px auto 50px;
+            padding: 0 20px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            padding: 40px;
+            border-radius: 40px;
+            box-shadow: 0 15px 35px rgba(162, 210, 255, 0.2);
+        }
+
+        section { margin-bottom: 30px; }
+
+        h2 {
+            border-left: 5px solid var(--primary-blue);
+            padding-left: 15px;
+            margin-bottom: 15px;
+            color: #74b9ff;
+        }
+
+        .info-box {
+            padding: 20px;
+            border-radius: 20px;
+            background-color: #f8fdff;
+            border-bottom: 4px solid var(--secondary-blue);
+        }
+
+        footer { text-align: center; padding: 40px; color: #a2d2ff; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">☁️ Arisa's Portfolio</div>
+    </nav>
+
+    <header>
+        <div class="profile-img"></div>
+        <h1>นางสาวอริสา วงสามิ่ง 🎀</h1>
+        <div class="student-id">รหัสนักศึกษา: 6650101346</div>
+    </header>
+
+    <div class="container">
+        <div class="card">
+            <section>
+                <h2>☁️ แนะนำตัว</h2>
+                <div class="info-box">
+                    สวัสดีค่ะ! ฉันชื่ออริสา ยินดีที่ได้รู้จักค่ะ เว็บไซต์นี้รวบรวมข้อมูลส่วนตัวและการศึกษาของฉันค่ะ ✨
+                </div>
+            </section>
+
+            <section>
+                <h2>🎓 การศึกษา</h2>
+                <div class="info-box">
+                    <strong>สถาบันการจัดการปัญญาภิวัฒน์ (PIM)</strong><br>
+                    คณะบริหารธุรกิจ สาขาการจัดการโลจิสติกส์และการคมนาคมขนส่ง
+                </div>
+            </section>
+
+            <section>
+                <h2>💌 ติดต่อ</h2>
+                <div class="info-box">
+                    📱 Instagram: @arisa_as<br>
+                    ✨ Student at PIM
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <footer>
+        <p>Made with 💙 by Arisa | ☁️✨🌈</p>
+    </footer>
+
+</body>
+</html>
