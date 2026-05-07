@@ -47,7 +47,6 @@
             padding: 20px;
         }
 
-        /* --- ส่วนที่ใส่รูปในวงกลมสีขาว --- */
         .profile-img {
             width: 180px;
             height: 180px;
@@ -56,7 +55,6 @@
             margin-bottom: 20px;
             border: 8px solid white;
             box-shadow: 0 5px 15px rgba(0,0,0,0.1);
-            /* ใช้รูปภาพจากลิงก์ที่คุณส่งมา */
             background-image: url('https://i.ibb.co/LXSyZWDS/image.png'); 
             background-size: cover;
             background-position: center;
@@ -85,20 +83,27 @@
             box-shadow: 0 15px 35px rgba(162, 210, 255, 0.2);
         }
 
-        section { margin-bottom: 30px; }
+        section { margin-bottom: 35px; }
 
         h2 {
             border-left: 5px solid var(--primary-blue);
             padding-left: 15px;
             margin-bottom: 15px;
             color: #74b9ff;
+            font-size: 1.4rem;
         }
 
         .info-box {
             padding: 20px;
-            border-radius: 20px;
+            border-radius: 25px;
             background-color: #f8fdff;
             border-bottom: 4px solid var(--secondary-blue);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
         }
 
         footer { text-align: center; padding: 40px; color: #a2d2ff; }
@@ -107,7 +112,7 @@
 <body>
 
     <nav>
-        <div class="logo">☁️ Arisa's Portfolio</div>
+        <div class="logo">☁️ Arisa's Space</div>
     </nav>
 
     <header>
@@ -119,25 +124,31 @@
     <div class="container">
         <div class="card">
             <section>
-                <h2>☁️ แนะนำตัว</h2>
+                <h2>☁️ แนะนำตัว (About Me)</h2>
                 <div class="info-box">
-                    สวัสดีค่ะ! ฉันชื่ออริสา ยินดีที่ได้รู้จักค่ะ เว็บไซต์นี้รวบรวมข้อมูลส่วนตัวและการศึกษาของฉันค่ะ ✨
+                    สวัสดีค่ะทุกคน! อริสานะคะ ยินดีที่ได้รู้จักค่ะ เว็บไซต์นี้สร้างขึ้นมาเพื่อแนะนำตัวและเก็บรวบรวมเรื่องราวดีๆ ของฉันค่ะ ✨🩵
                 </div>
             </section>
 
             <section>
-                <h2>🎓 การศึกษา</h2>
+                <h2>🎓 ข้อมูลการศึกษา (Education)</h2>
                 <div class="info-box">
-                    <strong>สถาบันการจัดการปัญญาภิวัฒน์ (PIM)</strong><br>
-                    คณะบริหารธุรกิจ สาขาการจัดการโลจิสติกส์และการคมนาคมขนส่ง
+                    <p><strong>📍 สถาบันที่เรียนอยู่</strong></p>
+                    <p>สถาบันการจัดการปัญญาภิวัฒน์ (PIM) ชั้นปีที่ 3</p>
+                    <p>ตั้งแต่พ.ศ. 2566 - ปัจจุบัน</p>
+                    <p>รหัสนักศึกษา: 6650101346</p>
                 </div>
             </section>
 
             <section>
-                <h2>💌 ติดต่อ</h2>
-                <div class="info-box">
-                    📱 Instagram: @arisa_as<br>
-                    ✨ Student at PIM
+                <h2>💌 ติดต่อฉัน (Contact)</h2>
+                <div class="contact-grid">
+                    <div class="info-box">
+                        📸 Instagram: @arisa_as
+                    </div>
+                    <div class="info-box">
+                        📱 Line: arisa.cute
+                    </div>
                 </div>
             </section>
         </div>
